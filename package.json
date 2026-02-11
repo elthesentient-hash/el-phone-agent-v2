@@ -1,0 +1,11 @@
+{
+  "name": "el-phone-agent",
+  "version": "14.0.0",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "twilio": "^4.19.0"
+  }
+}
